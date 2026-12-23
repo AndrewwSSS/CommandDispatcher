@@ -10,6 +10,11 @@ handler runs. `LineReader` collects those lines from any `Stream`.
 Header-only, no heap, no `String`, and on AVR the names and patterns stay in
 flash.
 
+<img src="docs/media/console.gif" width="600" alt="Terminal session: add 2 -7 prints -5; add 2 seven prints usage: add &lt;number&gt; &lt;number&gt;; blink prints usage: blink &lt;number&gt; [&lt;number&gt;]; stop prints unknown command: stop">
+
+The [Console example](examples/Console/Console.ino), run on a computer against
+the fake core in `test/fake/`. Lines after `>` are typed, the rest is its output.
+
 ## Install
 
 `platformio.ini`:
